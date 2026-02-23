@@ -1,8 +1,7 @@
-package io.concurrency.chapter04.exam05.logger;
+package io.concurrency.section5.logger;
 
 public class ThreadLocalLoggerExample {
     public static void main(String[] args) {
-
         Thread thread1 = new Thread(new LogWorker());
         Thread thread2 = new Thread(new LogWorker());
         Thread thread3 = new Thread(new LogWorker());

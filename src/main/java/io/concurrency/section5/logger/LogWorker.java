@@ -1,10 +1,8 @@
-package io.concurrency.chapter04.exam05.logger;
+package io.concurrency.section5.logger;
 
 public class LogWorker implements Runnable {
-
     @Override
     public void run() {
-
         ThreadLocalLogger.ServiceA serviceA = new ThreadLocalLogger.ServiceA();
         ThreadLocalLogger.ServiceB serviceB = new ThreadLocalLogger.ServiceB();
         ThreadLocalLogger.ServiceC serviceC = new ThreadLocalLogger.ServiceC();
@@ -25,5 +23,6 @@ public class LogWorker implements Runnable {
 
         ThreadLocalLogger.printLog();
         ThreadLocalLogger.clearLog();
+
     }
 }
